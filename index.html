@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Official Launch Countdown — OverPower RP</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- script deferred for progressive rendering -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Canvas used for animated background particles -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <div class="overlay"></div>
+
+  <main class="page-wrap">
+    <header class="hero">
+      <!-- Replace 'logo.png' with your logo / banner file placed in project root -->
+      <img src="logo.png" alt="OverPower RP Logo" class="logo" onerror="this.style.display='none'" />
+      <h1 class="title">Official Launch Countdown</h1>
+      <h2 class="subtitle">OverPower RP</h2>
+    </header>
+
+    <section id="countdown" class="countdown fade-in" aria-live="polite">
+      <div class="cards">
+        <div class="card" data-label="DAYS">
+          <div class="label">DAYS</div>
+          <div class="value" id="days">000</div>
+        </div>
+
+        <div class="card" data-label="HOURS">
+          <div class="label">HOURS</div>
+          <div class="value" id="hours">00</div>
+        </div>
+
+        <div class="card" data-label="MINUTES">
+          <div class="label">MINUTES</div>
+          <div class="value" id="minutes">00</div>
+        </div>
+
+        <div class="card" data-label="SECONDS">
+          <div class="label">SECONDS</div>
+          <div class="value" id="seconds">00</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Launching June 12, 2026 • 11:00 PM (Saudi Arabia Time)
+    </footer>
+  </main>
+
+  <noscript>
+    <div class="no-js">JavaScript is required to run the live countdown.</div>
+  </noscript>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Official Launch Countdown — OverPower RP</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="Official Launch Countdown for OverPower RP — cinematic gaming countdown." />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="bg-canvas" aria-hidden="true"></canvas>
+      <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+      <div class="overlay"></div>
+
+      <main class="container">
+        <header class="header">
+          <!-- Replace logo.png with your provided logo image -->
+          <img src="logo.png" alt="OverPower RP Logo" class="logo" onerror="this.style.display='none'"/>
+          <h1 class="title">Official Launch Countdown</h1>
+          <p class="subtitle">OverPower RP</p>
+        </header>
+
+        <section class="countdown" aria-live="polite">
+          <div class="card">
+            <div class="label">DAYS</div>
+            <div class="value" id="days">000</div>
+          </div>
+          <div class="card">
+            <div class="label">HOURS</div>
+            <div class="value" id="hours">00</div>
+          </div>
+          <div class="card">
+            <div class="label">MINUTES</div>
+            <div class="value" id="minutes">00</div>
+          </div>
+          <div class="card">
+            <div class="label">SECONDS</div>
+            <div class="value" id="seconds">00</div>
+          </div>
+        </section>
+
+        <div id="launch-message" class="launch-message" hidden>
+          🚀 OVERPOWER RP IS NOW LIVE! 🚀
+        </div>
+
+        <footer class="footer">Launching June 12, 2026 • 11:00 PM (Saudi Arabia Time)</footer>
+      </main>
+
+      <!-- Background image is referenced in CSS as background.jpg; replace with provided image -->
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
